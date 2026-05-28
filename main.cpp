@@ -3,6 +3,6 @@
 int add(int a, int b) { return a + b; }
 
 int main() {
-std::cout << "Master branch line" << std::endl;
+std::cout << "Feature branch text" << std::endl;
     return 0;
 }
